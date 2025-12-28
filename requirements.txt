@@ -1,0 +1,10 @@
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+torch
+torchvision
+# Note: SAM 2 might need to be installed from source or specific wheel
+# git+https://github.com/facebookresearch/segment-anything-2.git
+ultralytics
